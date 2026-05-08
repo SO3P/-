@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=ChosunVu&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "ChosunVu", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-300 font-sans antialiased overflow-x-hidden selection:bg-red-500/30 selection:text-red-200;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-zinc-100 font-bold tracking-tight;
+  }
+}
