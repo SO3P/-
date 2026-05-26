@@ -175,7 +175,7 @@ export const characters: CharacterItem[] = [
     image: 'https://lh3.googleusercontent.com/d/10WG9hBayWDsk_TS9zXjpPdwwfyUhKLIl',
     color: 'from-orange-800 to-orange-950',
     appearance: '28세. 181cm의 탄탄한 근육질 몸매. 하늘색 머리와 정갈한 군복.',
-    personality: '티 없이 맑은 친화력의 소유자. 어리바리해 보이지만 직감이 짐승처럼 뛰어나다.',
+    personality: '부드러운 친화력을 지녔지만, 누구보다도 짐승 같은 직감과 맹목적인 보호 본능으로 움직이는 남자.',
     traits: [
       '생체 변이',
       '이타주의자',
@@ -267,7 +267,7 @@ export const raids: RaidItem[] = [
     location: '중국 베이징 도심',
     description: '등장만으로도 일대를 거대한 피바다로 침수시킨 투쟁과 압살(壓殺)의 악마. 교묘한 함정이나 조작조차 필요 없이, 오로지 압도적인 체급과 무자비한 폭력으로만 모든 것을 찍어 누르는 원초적인 재앙이다.',
     image: 'https://lh3.googleusercontent.com/d/1ZM3QKav_0nVW7tz2VPliRCUUySNZajw8',
-    gimmick: '[기준 수치: HP 800]. 대원들의 총공세(다이스 결과값의 무조건적인 합산)만큼만 피해가 차감된다. '
+    gimmick: '[기준 수치: HP 600]. 대원들의 총공세(다이스 결과값의 무조건적인 합산)만큼만 피해가 차감된다. '
   },
   {
     id: 'andras',
